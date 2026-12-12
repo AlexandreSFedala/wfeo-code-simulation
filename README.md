@@ -1,4 +1,4 @@
-# Smart Platform Simulation
+# HOW TO: Smart Platform Simulation
 
 A Transit simulation (`Program.cs`) and analytics dashboard (`dashboard.py`) evaluating our four-tier predictive crowd indication system across a 14-station, 3-train, 8-carriage rail corridor.
 
