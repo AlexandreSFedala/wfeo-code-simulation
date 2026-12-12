@@ -77,7 +77,7 @@ A 6-panel dashboard window will open showing System Clearance Time, Platform Aba
 
 ---
 
-## 4. Quick 2-Minute Jury Test
+## 4. Steps for a short test of our code
 1. **Optional:** Run `python dashboard.py` right away to reproduce the exact graphs from our report using the included `hackathon_sim_results.csv`.
 2. Launch the simulation and let **Time Skip** log ~1,500 baseline stops (~15 seconds).
 3. Press **`P`** to enable the predictive LEDs and let it log another ~1,500 stops.
